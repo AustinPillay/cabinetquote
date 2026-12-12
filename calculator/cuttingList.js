@@ -155,7 +155,6 @@ export function wallUnitCutList({
   const innerWidth = widthMM - (2 * t);
   const innerHeight = heightMM - (2 * t);
   const innerDepth = depthMM - t; // depth minus back board
-  const doorHeightWithGrip = doorHeight + 18; // add 16mm past carcass for finger grip
 
   // ---- CARCASS ----
   panels.push({
